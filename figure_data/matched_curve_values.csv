@@ -1,0 +1,1033 @@
+method,sharing_percent,quartets,hits_of_512
+Ridge,1,0,0
+Ridge,1,1,0
+Ridge,1,2,0
+Ridge,1,3,0
+Ridge,1,4,0
+Ridge,1,5,89
+Ridge,1,6,104
+Ridge,1,7,107
+Ridge,1,8,107
+Ridge,1,9,131
+Ridge,1,10,149
+Ridge,1,11,152
+Ridge,1,12,162
+Ridge,1,13,175
+Ridge,1,14,192
+Ridge,1,15,194
+Ridge,1,16,195
+Ridge,1,17,200
+Ridge,1,18,209
+Ridge,1,19,225
+Ridge,1,20,227
+Ridge,1,21,231
+Ridge,1,22,234
+Ridge,1,23,239
+Ridge,1,24,241
+Ridge,1,25,244
+Ridge,1,26,247
+Ridge,1,27,250
+Ridge,1,28,254
+Ridge,1,29,255
+Ridge,1,30,257
+Ridge,1,31,260
+Ridge,1,32,264
+Ridge,1,33,269
+Ridge,1,34,269
+Ridge,1,35,269
+Ridge,1,36,270
+Ridge,1,37,274
+Ridge,1,38,276
+Ridge,1,39,278
+Ridge,1,40,280
+Ridge,1,41,284
+Ridge,1,42,285
+Ridge,1,43,288
+Ridge,1,44,290
+Ridge,1,45,292
+Ridge,1,46,294
+Ridge,1,47,295
+Ridge,1,48,297
+Ridge,1,49,297
+Ridge,1,50,297
+Ridge,1,51,298
+Ridge,1,52,299
+Ridge,1,53,300
+Ridge,1,54,301
+Ridge,1,55,302
+Ridge,1,56,303
+Ridge,1,57,304
+Ridge,1,58,304
+Ridge,1,59,305
+Ridge,1,60,305
+Ridge,1,61,307
+Ridge,1,62,308
+Ridge,1,63,309
+Ridge,1,64,309
+Ridge,1,65,312
+Ridge,1,66,315
+Ridge,1,67,315
+Ridge,1,68,315
+Ridge,1,69,315
+Ridge,1,70,317
+Ridge,1,71,317
+Ridge,1,72,317
+Ridge,1,73,318
+Ridge,1,74,320
+Ridge,1,75,322
+Ridge,1,76,323
+Ridge,1,77,324
+Ridge,1,78,325
+Ridge,1,79,327
+Ridge,1,80,328
+Ridge,1,81,328
+Ridge,1,82,330
+Ridge,1,83,330
+Ridge,1,84,331
+Ridge,1,85,332
+Ridge,1,86,334
+Ridge,1,87,335
+Ridge,1,88,335
+Ridge,1,89,336
+Ridge,1,90,337
+Ridge,1,91,338
+Ridge,1,92,339
+Ridge,1,93,340
+Ridge,1,94,340
+Ridge,1,95,340
+Ridge,1,96,341
+Ridge,1,97,341
+Ridge,1,98,341
+Ridge,1,99,341
+Ridge,1,100,342
+Ridge,1,101,342
+Ridge,1,102,343
+Ridge,1,103,344
+Ridge,1,104,344
+Ridge,1,105,344
+Ridge,1,106,344
+Ridge,1,107,344
+Ridge,1,108,344
+Ridge,1,109,345
+Ridge,1,110,345
+Ridge,1,111,346
+Ridge,1,112,347
+Ridge,1,113,348
+Ridge,1,114,348
+Ridge,1,115,348
+Ridge,1,116,348
+Ridge,1,117,349
+Ridge,1,118,350
+Ridge,1,119,350
+Ridge,1,120,350
+Ridge,1,121,350
+Ridge,1,122,351
+Ridge,1,123,351
+Ridge,1,124,353
+Ridge,1,125,353
+Ridge,1,126,353
+Ridge,1,127,354
+Ridge,1,128,354
+Intercept,1,0,0
+Intercept,1,1,0
+Intercept,1,2,0
+Intercept,1,3,0
+Intercept,1,4,0
+Intercept,1,5,109
+Intercept,1,6,113
+Intercept,1,7,113
+Intercept,1,8,113
+Intercept,1,9,120
+Intercept,1,10,148
+Intercept,1,11,151
+Intercept,1,12,151
+Intercept,1,13,152
+Intercept,1,14,172
+Intercept,1,15,174
+Intercept,1,16,175
+Intercept,1,17,176
+Intercept,1,18,180
+Intercept,1,19,192
+Intercept,1,20,196
+Intercept,1,21,196
+Intercept,1,22,198
+Intercept,1,23,201
+Intercept,1,24,209
+Intercept,1,25,209
+Intercept,1,26,209
+Intercept,1,27,209
+Intercept,1,28,220
+Intercept,1,29,221
+Intercept,1,30,223
+Intercept,1,31,223
+Intercept,1,32,227
+Intercept,1,33,231
+Intercept,1,34,232
+Intercept,1,35,233
+Intercept,1,36,234
+Intercept,1,37,238
+Intercept,1,38,240
+Intercept,1,39,240
+Intercept,1,40,240
+Intercept,1,41,240
+Intercept,1,42,245
+Intercept,1,43,247
+Intercept,1,44,247
+Intercept,1,45,247
+Intercept,1,46,251
+Intercept,1,47,252
+Intercept,1,48,252
+Intercept,1,49,252
+Intercept,1,50,252
+Intercept,1,51,254
+Intercept,1,52,255
+Intercept,1,53,255
+Intercept,1,54,255
+Intercept,1,55,255
+Intercept,1,56,257
+Intercept,1,57,257
+Intercept,1,58,257
+Intercept,1,59,257
+Intercept,1,60,258
+Intercept,1,61,258
+Intercept,1,62,258
+Intercept,1,63,258
+Intercept,1,64,259
+Intercept,1,65,260
+Intercept,1,66,260
+Intercept,1,67,260
+Intercept,1,68,260
+Intercept,1,69,261
+Intercept,1,70,261
+Intercept,1,71,261
+Intercept,1,72,261
+Intercept,1,73,261
+Intercept,1,74,263
+Intercept,1,75,264
+Intercept,1,76,264
+Intercept,1,77,264
+Intercept,1,78,264
+Intercept,1,79,265
+Intercept,1,80,265
+Intercept,1,81,265
+Intercept,1,82,265
+Intercept,1,83,266
+Intercept,1,84,267
+Intercept,1,85,267
+Intercept,1,86,267
+Intercept,1,87,267
+Intercept,1,88,268
+Intercept,1,89,268
+Intercept,1,90,268
+Intercept,1,91,268
+Intercept,1,92,269
+Intercept,1,93,271
+Intercept,1,94,272
+Intercept,1,95,272
+Intercept,1,96,272
+Intercept,1,97,272
+Intercept,1,98,272
+Intercept,1,99,272
+Intercept,1,100,272
+Intercept,1,101,272
+Intercept,1,102,273
+Intercept,1,103,273
+Intercept,1,104,274
+Intercept,1,105,274
+Intercept,1,106,274
+Intercept,1,107,274
+Intercept,1,108,274
+Intercept,1,109,274
+Intercept,1,110,274
+Intercept,1,111,274
+Intercept,1,112,274
+Intercept,1,113,275
+Intercept,1,114,275
+Intercept,1,115,276
+Intercept,1,116,276
+Intercept,1,117,277
+Intercept,1,118,277
+Intercept,1,119,277
+Intercept,1,120,277
+Intercept,1,121,278
+Intercept,1,122,278
+Intercept,1,123,278
+Intercept,1,124,279
+Intercept,1,125,279
+Intercept,1,126,279
+Intercept,1,127,279
+Intercept,1,128,279
+Constant 0.90,1,0,0
+Constant 0.90,1,1,0
+Constant 0.90,1,2,0
+Constant 0.90,1,3,0
+Constant 0.90,1,4,0
+Constant 0.90,1,5,113
+Constant 0.90,1,6,117
+Constant 0.90,1,7,117
+Constant 0.90,1,8,117
+Constant 0.90,1,9,117
+Constant 0.90,1,10,150
+Constant 0.90,1,11,153
+Constant 0.90,1,12,153
+Constant 0.90,1,13,153
+Constant 0.90,1,14,171
+Constant 0.90,1,15,173
+Constant 0.90,1,16,174
+Constant 0.90,1,17,174
+Constant 0.90,1,18,174
+Constant 0.90,1,19,188
+Constant 0.90,1,20,190
+Constant 0.90,1,21,190
+Constant 0.90,1,22,190
+Constant 0.90,1,23,190
+Constant 0.90,1,24,199
+Constant 0.90,1,25,199
+Constant 0.90,1,26,199
+Constant 0.90,1,27,199
+Constant 0.90,1,28,210
+Constant 0.90,1,29,211
+Constant 0.90,1,30,211
+Constant 0.90,1,31,211
+Constant 0.90,1,32,211
+Constant 0.90,1,33,217
+Constant 0.90,1,34,218
+Constant 0.90,1,35,218
+Constant 0.90,1,36,218
+Constant 0.90,1,37,223
+Constant 0.90,1,38,224
+Constant 0.90,1,39,224
+Constant 0.90,1,40,224
+Constant 0.90,1,41,224
+Constant 0.90,1,42,230
+Constant 0.90,1,43,232
+Constant 0.90,1,44,232
+Constant 0.90,1,45,232
+Constant 0.90,1,46,235
+Constant 0.90,1,47,236
+Constant 0.90,1,48,236
+Constant 0.90,1,49,236
+Constant 0.90,1,50,236
+Constant 0.90,1,51,237
+Constant 0.90,1,52,238
+Constant 0.90,1,53,238
+Constant 0.90,1,54,238
+Constant 0.90,1,55,238
+Constant 0.90,1,56,241
+Constant 0.90,1,57,241
+Constant 0.90,1,58,241
+Constant 0.90,1,59,241
+Constant 0.90,1,60,242
+Constant 0.90,1,61,242
+Constant 0.90,1,62,242
+Constant 0.90,1,63,242
+Constant 0.90,1,64,242
+Constant 0.90,1,65,243
+Constant 0.90,1,66,243
+Constant 0.90,1,67,243
+Constant 0.90,1,68,243
+Constant 0.90,1,69,244
+Constant 0.90,1,70,244
+Constant 0.90,1,71,244
+Constant 0.90,1,72,244
+Constant 0.90,1,73,244
+Constant 0.90,1,74,246
+Constant 0.90,1,75,247
+Constant 0.90,1,76,247
+Constant 0.90,1,77,247
+Constant 0.90,1,78,247
+Constant 0.90,1,79,248
+Constant 0.90,1,80,248
+Constant 0.90,1,81,248
+Constant 0.90,1,82,248
+Constant 0.90,1,83,249
+Constant 0.90,1,84,250
+Constant 0.90,1,85,250
+Constant 0.90,1,86,250
+Constant 0.90,1,87,250
+Constant 0.90,1,88,251
+Constant 0.90,1,89,251
+Constant 0.90,1,90,251
+Constant 0.90,1,91,251
+Constant 0.90,1,92,252
+Constant 0.90,1,93,254
+Constant 0.90,1,94,255
+Constant 0.90,1,95,255
+Constant 0.90,1,96,255
+Constant 0.90,1,97,255
+Constant 0.90,1,98,255
+Constant 0.90,1,99,255
+Constant 0.90,1,100,255
+Constant 0.90,1,101,255
+Constant 0.90,1,102,256
+Constant 0.90,1,103,256
+Constant 0.90,1,104,256
+Constant 0.90,1,105,256
+Constant 0.90,1,106,256
+Constant 0.90,1,107,256
+Constant 0.90,1,108,256
+Constant 0.90,1,109,256
+Constant 0.90,1,110,256
+Constant 0.90,1,111,256
+Constant 0.90,1,112,256
+Constant 0.90,1,113,257
+Constant 0.90,1,114,257
+Constant 0.90,1,115,258
+Constant 0.90,1,116,258
+Constant 0.90,1,117,259
+Constant 0.90,1,118,259
+Constant 0.90,1,119,259
+Constant 0.90,1,120,259
+Constant 0.90,1,121,260
+Constant 0.90,1,122,260
+Constant 0.90,1,123,260
+Constant 0.90,1,124,261
+Constant 0.90,1,125,261
+Constant 0.90,1,126,261
+Constant 0.90,1,127,261
+Constant 0.90,1,128,261
+Copy score 0.02,1,0,0
+Copy score 0.02,1,1,0
+Copy score 0.02,1,2,0
+Copy score 0.02,1,3,0
+Copy score 0.02,1,4,0
+Copy score 0.02,1,5,40
+Copy score 0.02,1,6,81
+Copy score 0.02,1,7,112
+Copy score 0.02,1,8,130
+Copy score 0.02,1,9,146
+Copy score 0.02,1,10,158
+Copy score 0.02,1,11,170
+Copy score 0.02,1,12,183
+Copy score 0.02,1,13,201
+Copy score 0.02,1,14,212
+Copy score 0.02,1,15,226
+Copy score 0.02,1,16,233
+Copy score 0.02,1,17,239
+Copy score 0.02,1,18,249
+Copy score 0.02,1,19,256
+Copy score 0.02,1,20,263
+Copy score 0.02,1,21,267
+Copy score 0.02,1,22,270
+Copy score 0.02,1,23,277
+Copy score 0.02,1,24,278
+Copy score 0.02,1,25,283
+Copy score 0.02,1,26,287
+Copy score 0.02,1,27,291
+Copy score 0.02,1,28,298
+Copy score 0.02,1,29,300
+Copy score 0.02,1,30,302
+Copy score 0.02,1,31,306
+Copy score 0.02,1,32,309
+Copy score 0.02,1,33,311
+Copy score 0.02,1,34,312
+Copy score 0.02,1,35,312
+Copy score 0.02,1,36,316
+Copy score 0.02,1,37,317
+Copy score 0.02,1,38,321
+Copy score 0.02,1,39,323
+Copy score 0.02,1,40,324
+Copy score 0.02,1,41,327
+Copy score 0.02,1,42,328
+Copy score 0.02,1,43,329
+Copy score 0.02,1,44,333
+Copy score 0.02,1,45,333
+Copy score 0.02,1,46,335
+Copy score 0.02,1,47,337
+Copy score 0.02,1,48,338
+Copy score 0.02,1,49,341
+Copy score 0.02,1,50,341
+Copy score 0.02,1,51,343
+Copy score 0.02,1,52,343
+Copy score 0.02,1,53,343
+Copy score 0.02,1,54,345
+Copy score 0.02,1,55,346
+Copy score 0.02,1,56,346
+Copy score 0.02,1,57,346
+Copy score 0.02,1,58,347
+Copy score 0.02,1,59,350
+Copy score 0.02,1,60,350
+Copy score 0.02,1,61,350
+Copy score 0.02,1,62,352
+Copy score 0.02,1,63,354
+Copy score 0.02,1,64,354
+Copy score 0.02,1,65,355
+Copy score 0.02,1,66,356
+Copy score 0.02,1,67,358
+Copy score 0.02,1,68,358
+Copy score 0.02,1,69,358
+Copy score 0.02,1,70,359
+Copy score 0.02,1,71,360
+Copy score 0.02,1,72,361
+Copy score 0.02,1,73,363
+Copy score 0.02,1,74,363
+Copy score 0.02,1,75,363
+Copy score 0.02,1,76,366
+Copy score 0.02,1,77,366
+Copy score 0.02,1,78,366
+Copy score 0.02,1,79,367
+Copy score 0.02,1,80,367
+Copy score 0.02,1,81,367
+Copy score 0.02,1,82,367
+Copy score 0.02,1,83,368
+Copy score 0.02,1,84,370
+Copy score 0.02,1,85,370
+Copy score 0.02,1,86,370
+Copy score 0.02,1,87,370
+Copy score 0.02,1,88,371
+Copy score 0.02,1,89,371
+Copy score 0.02,1,90,372
+Copy score 0.02,1,91,373
+Copy score 0.02,1,92,374
+Copy score 0.02,1,93,374
+Copy score 0.02,1,94,374
+Copy score 0.02,1,95,377
+Copy score 0.02,1,96,377
+Copy score 0.02,1,97,377
+Copy score 0.02,1,98,377
+Copy score 0.02,1,99,378
+Copy score 0.02,1,100,378
+Copy score 0.02,1,101,378
+Copy score 0.02,1,102,378
+Copy score 0.02,1,103,378
+Copy score 0.02,1,104,378
+Copy score 0.02,1,105,378
+Copy score 0.02,1,106,378
+Copy score 0.02,1,107,378
+Copy score 0.02,1,108,378
+Copy score 0.02,1,109,379
+Copy score 0.02,1,110,379
+Copy score 0.02,1,111,380
+Copy score 0.02,1,112,380
+Copy score 0.02,1,113,380
+Copy score 0.02,1,114,380
+Copy score 0.02,1,115,380
+Copy score 0.02,1,116,380
+Copy score 0.02,1,117,381
+Copy score 0.02,1,118,381
+Copy score 0.02,1,119,381
+Copy score 0.02,1,120,382
+Copy score 0.02,1,121,382
+Copy score 0.02,1,122,382
+Copy score 0.02,1,123,382
+Copy score 0.02,1,124,382
+Copy score 0.02,1,125,383
+Copy score 0.02,1,126,383
+Copy score 0.02,1,127,383
+Copy score 0.02,1,128,383
+Ridge,2,0,0
+Ridge,2,1,0
+Ridge,2,2,0
+Ridge,2,3,0
+Ridge,2,4,0
+Ridge,2,5,191
+Ridge,2,6,240
+Ridge,2,7,246
+Ridge,2,8,251
+Ridge,2,9,302
+Ridge,2,10,329
+Ridge,2,11,333
+Ridge,2,12,352
+Ridge,2,13,362
+Ridge,2,14,373
+Ridge,2,15,381
+Ridge,2,16,384
+Ridge,2,17,386
+Ridge,2,18,399
+Ridge,2,19,404
+Ridge,2,20,405
+Ridge,2,21,408
+Ridge,2,22,411
+Ridge,2,23,416
+Ridge,2,24,417
+Ridge,2,25,420
+Ridge,2,26,421
+Ridge,2,27,424
+Ridge,2,28,427
+Ridge,2,29,429
+Ridge,2,30,434
+Ridge,2,31,434
+Ridge,2,32,436
+Ridge,2,33,437
+Ridge,2,34,437
+Ridge,2,35,437
+Ridge,2,36,439
+Ridge,2,37,441
+Ridge,2,38,443
+Ridge,2,39,444
+Ridge,2,40,448
+Ridge,2,41,449
+Ridge,2,42,449
+Ridge,2,43,449
+Ridge,2,44,450
+Ridge,2,45,451
+Ridge,2,46,451
+Ridge,2,47,451
+Ridge,2,48,451
+Ridge,2,49,453
+Ridge,2,50,454
+Ridge,2,51,457
+Ridge,2,52,457
+Ridge,2,53,458
+Ridge,2,54,459
+Ridge,2,55,459
+Ridge,2,56,459
+Ridge,2,57,459
+Ridge,2,58,459
+Ridge,2,59,460
+Ridge,2,60,461
+Ridge,2,61,461
+Ridge,2,62,463
+Ridge,2,63,463
+Ridge,2,64,463
+Ridge,2,65,464
+Ridge,2,66,466
+Ridge,2,67,466
+Ridge,2,68,466
+Ridge,2,69,466
+Ridge,2,70,466
+Ridge,2,71,467
+Ridge,2,72,467
+Ridge,2,73,467
+Ridge,2,74,468
+Ridge,2,75,468
+Ridge,2,76,468
+Ridge,2,77,468
+Ridge,2,78,468
+Ridge,2,79,468
+Ridge,2,80,468
+Ridge,2,81,469
+Ridge,2,82,469
+Ridge,2,83,469
+Ridge,2,84,469
+Ridge,2,85,469
+Ridge,2,86,469
+Ridge,2,87,470
+Ridge,2,88,470
+Ridge,2,89,470
+Ridge,2,90,470
+Ridge,2,91,470
+Ridge,2,92,470
+Ridge,2,93,470
+Ridge,2,94,471
+Ridge,2,95,471
+Ridge,2,96,471
+Ridge,2,97,471
+Ridge,2,98,473
+Ridge,2,99,473
+Ridge,2,100,473
+Ridge,2,101,473
+Ridge,2,102,473
+Ridge,2,103,473
+Ridge,2,104,474
+Ridge,2,105,474
+Ridge,2,106,474
+Ridge,2,107,474
+Ridge,2,108,475
+Ridge,2,109,475
+Ridge,2,110,475
+Ridge,2,111,475
+Ridge,2,112,476
+Ridge,2,113,476
+Ridge,2,114,476
+Ridge,2,115,476
+Ridge,2,116,477
+Ridge,2,117,477
+Ridge,2,118,477
+Ridge,2,119,477
+Ridge,2,120,478
+Ridge,2,121,478
+Ridge,2,122,478
+Ridge,2,123,478
+Ridge,2,124,478
+Ridge,2,125,478
+Ridge,2,126,479
+Ridge,2,127,479
+Ridge,2,128,479
+Intercept,2,0,0
+Intercept,2,1,0
+Intercept,2,2,0
+Intercept,2,3,0
+Intercept,2,4,0
+Intercept,2,5,246
+Intercept,2,6,255
+Intercept,2,7,257
+Intercept,2,8,258
+Intercept,2,9,275
+Intercept,2,10,334
+Intercept,2,11,335
+Intercept,2,12,336
+Intercept,2,13,341
+Intercept,2,14,366
+Intercept,2,15,368
+Intercept,2,16,372
+Intercept,2,17,373
+Intercept,2,18,375
+Intercept,2,19,384
+Intercept,2,20,390
+Intercept,2,21,391
+Intercept,2,22,394
+Intercept,2,23,396
+Intercept,2,24,398
+Intercept,2,25,398
+Intercept,2,26,400
+Intercept,2,27,401
+Intercept,2,28,406
+Intercept,2,29,408
+Intercept,2,30,410
+Intercept,2,31,411
+Intercept,2,32,412
+Intercept,2,33,414
+Intercept,2,34,417
+Intercept,2,35,417
+Intercept,2,36,418
+Intercept,2,37,420
+Intercept,2,38,422
+Intercept,2,39,422
+Intercept,2,40,422
+Intercept,2,41,423
+Intercept,2,42,425
+Intercept,2,43,425
+Intercept,2,44,426
+Intercept,2,45,426
+Intercept,2,46,426
+Intercept,2,47,426
+Intercept,2,48,426
+Intercept,2,49,426
+Intercept,2,50,428
+Intercept,2,51,430
+Intercept,2,52,431
+Intercept,2,53,431
+Intercept,2,54,433
+Intercept,2,55,434
+Intercept,2,56,434
+Intercept,2,57,435
+Intercept,2,58,437
+Intercept,2,59,438
+Intercept,2,60,439
+Intercept,2,61,439
+Intercept,2,62,439
+Intercept,2,63,440
+Intercept,2,64,440
+Intercept,2,65,440
+Intercept,2,66,440
+Intercept,2,67,440
+Intercept,2,68,442
+Intercept,2,69,442
+Intercept,2,70,442
+Intercept,2,71,443
+Intercept,2,72,444
+Intercept,2,73,444
+Intercept,2,74,446
+Intercept,2,75,446
+Intercept,2,76,446
+Intercept,2,77,446
+Intercept,2,78,446
+Intercept,2,79,446
+Intercept,2,80,446
+Intercept,2,81,447
+Intercept,2,82,450
+Intercept,2,83,451
+Intercept,2,84,451
+Intercept,2,85,453
+Intercept,2,86,453
+Intercept,2,87,453
+Intercept,2,88,453
+Intercept,2,89,453
+Intercept,2,90,453
+Intercept,2,91,453
+Intercept,2,92,453
+Intercept,2,93,453
+Intercept,2,94,453
+Intercept,2,95,454
+Intercept,2,96,455
+Intercept,2,97,455
+Intercept,2,98,455
+Intercept,2,99,455
+Intercept,2,100,455
+Intercept,2,101,455
+Intercept,2,102,455
+Intercept,2,103,455
+Intercept,2,104,456
+Intercept,2,105,456
+Intercept,2,106,456
+Intercept,2,107,456
+Intercept,2,108,456
+Intercept,2,109,456
+Intercept,2,110,456
+Intercept,2,111,456
+Intercept,2,112,456
+Intercept,2,113,456
+Intercept,2,114,456
+Intercept,2,115,456
+Intercept,2,116,456
+Intercept,2,117,456
+Intercept,2,118,456
+Intercept,2,119,456
+Intercept,2,120,457
+Intercept,2,121,457
+Intercept,2,122,457
+Intercept,2,123,457
+Intercept,2,124,457
+Intercept,2,125,457
+Intercept,2,126,457
+Intercept,2,127,457
+Intercept,2,128,457
+Constant 0.90,2,0,0
+Constant 0.90,2,1,0
+Constant 0.90,2,2,0
+Constant 0.90,2,3,0
+Constant 0.90,2,4,0
+Constant 0.90,2,5,260
+Constant 0.90,2,6,265
+Constant 0.90,2,7,265
+Constant 0.90,2,8,265
+Constant 0.90,2,9,265
+Constant 0.90,2,10,336
+Constant 0.90,2,11,338
+Constant 0.90,2,12,338
+Constant 0.90,2,13,338
+Constant 0.90,2,14,367
+Constant 0.90,2,15,369
+Constant 0.90,2,16,369
+Constant 0.90,2,17,369
+Constant 0.90,2,18,369
+Constant 0.90,2,19,379
+Constant 0.90,2,20,381
+Constant 0.90,2,21,381
+Constant 0.90,2,22,381
+Constant 0.90,2,23,381
+Constant 0.90,2,24,387
+Constant 0.90,2,25,388
+Constant 0.90,2,26,388
+Constant 0.90,2,27,388
+Constant 0.90,2,28,394
+Constant 0.90,2,29,394
+Constant 0.90,2,30,394
+Constant 0.90,2,31,394
+Constant 0.90,2,32,394
+Constant 0.90,2,33,396
+Constant 0.90,2,34,396
+Constant 0.90,2,35,396
+Constant 0.90,2,36,396
+Constant 0.90,2,37,398
+Constant 0.90,2,38,398
+Constant 0.90,2,39,398
+Constant 0.90,2,40,399
+Constant 0.90,2,41,399
+Constant 0.90,2,42,402
+Constant 0.90,2,43,403
+Constant 0.90,2,44,403
+Constant 0.90,2,45,404
+Constant 0.90,2,46,406
+Constant 0.90,2,47,406
+Constant 0.90,2,48,406
+Constant 0.90,2,49,406
+Constant 0.90,2,50,406
+Constant 0.90,2,51,406
+Constant 0.90,2,52,406
+Constant 0.90,2,53,406
+Constant 0.90,2,54,406
+Constant 0.90,2,55,406
+Constant 0.90,2,56,408
+Constant 0.90,2,57,409
+Constant 0.90,2,58,409
+Constant 0.90,2,59,409
+Constant 0.90,2,60,409
+Constant 0.90,2,61,409
+Constant 0.90,2,62,409
+Constant 0.90,2,63,409
+Constant 0.90,2,64,409
+Constant 0.90,2,65,411
+Constant 0.90,2,66,411
+Constant 0.90,2,67,411
+Constant 0.90,2,68,411
+Constant 0.90,2,69,413
+Constant 0.90,2,70,413
+Constant 0.90,2,71,413
+Constant 0.90,2,72,413
+Constant 0.90,2,73,413
+Constant 0.90,2,74,414
+Constant 0.90,2,75,414
+Constant 0.90,2,76,414
+Constant 0.90,2,77,414
+Constant 0.90,2,78,414
+Constant 0.90,2,79,414
+Constant 0.90,2,80,414
+Constant 0.90,2,81,414
+Constant 0.90,2,82,414
+Constant 0.90,2,83,414
+Constant 0.90,2,84,414
+Constant 0.90,2,85,414
+Constant 0.90,2,86,414
+Constant 0.90,2,87,414
+Constant 0.90,2,88,414
+Constant 0.90,2,89,414
+Constant 0.90,2,90,414
+Constant 0.90,2,91,414
+Constant 0.90,2,92,414
+Constant 0.90,2,93,414
+Constant 0.90,2,94,414
+Constant 0.90,2,95,414
+Constant 0.90,2,96,414
+Constant 0.90,2,97,414
+Constant 0.90,2,98,414
+Constant 0.90,2,99,414
+Constant 0.90,2,100,414
+Constant 0.90,2,101,414
+Constant 0.90,2,102,414
+Constant 0.90,2,103,414
+Constant 0.90,2,104,414
+Constant 0.90,2,105,414
+Constant 0.90,2,106,414
+Constant 0.90,2,107,414
+Constant 0.90,2,108,414
+Constant 0.90,2,109,414
+Constant 0.90,2,110,414
+Constant 0.90,2,111,414
+Constant 0.90,2,112,414
+Constant 0.90,2,113,414
+Constant 0.90,2,114,414
+Constant 0.90,2,115,414
+Constant 0.90,2,116,414
+Constant 0.90,2,117,414
+Constant 0.90,2,118,414
+Constant 0.90,2,119,414
+Constant 0.90,2,120,414
+Constant 0.90,2,121,415
+Constant 0.90,2,122,415
+Constant 0.90,2,123,415
+Constant 0.90,2,124,415
+Constant 0.90,2,125,415
+Constant 0.90,2,126,415
+Constant 0.90,2,127,415
+Constant 0.90,2,128,415
+Copy score 0.02,2,0,0
+Copy score 0.02,2,1,0
+Copy score 0.02,2,2,0
+Copy score 0.02,2,3,0
+Copy score 0.02,2,4,0
+Copy score 0.02,2,5,184
+Copy score 0.02,2,6,243
+Copy score 0.02,2,7,285
+Copy score 0.02,2,8,304
+Copy score 0.02,2,9,320
+Copy score 0.02,2,10,350
+Copy score 0.02,2,11,360
+Copy score 0.02,2,12,366
+Copy score 0.02,2,13,375
+Copy score 0.02,2,14,380
+Copy score 0.02,2,15,383
+Copy score 0.02,2,16,392
+Copy score 0.02,2,17,396
+Copy score 0.02,2,18,401
+Copy score 0.02,2,19,402
+Copy score 0.02,2,20,404
+Copy score 0.02,2,21,407
+Copy score 0.02,2,22,410
+Copy score 0.02,2,23,414
+Copy score 0.02,2,24,415
+Copy score 0.02,2,25,420
+Copy score 0.02,2,26,421
+Copy score 0.02,2,27,423
+Copy score 0.02,2,28,427
+Copy score 0.02,2,29,428
+Copy score 0.02,2,30,434
+Copy score 0.02,2,31,435
+Copy score 0.02,2,32,436
+Copy score 0.02,2,33,437
+Copy score 0.02,2,34,440
+Copy score 0.02,2,35,442
+Copy score 0.02,2,36,446
+Copy score 0.02,2,37,446
+Copy score 0.02,2,38,446
+Copy score 0.02,2,39,449
+Copy score 0.02,2,40,450
+Copy score 0.02,2,41,451
+Copy score 0.02,2,42,453
+Copy score 0.02,2,43,454
+Copy score 0.02,2,44,455
+Copy score 0.02,2,45,456
+Copy score 0.02,2,46,459
+Copy score 0.02,2,47,460
+Copy score 0.02,2,48,461
+Copy score 0.02,2,49,465
+Copy score 0.02,2,50,465
+Copy score 0.02,2,51,466
+Copy score 0.02,2,52,466
+Copy score 0.02,2,53,466
+Copy score 0.02,2,54,466
+Copy score 0.02,2,55,467
+Copy score 0.02,2,56,467
+Copy score 0.02,2,57,471
+Copy score 0.02,2,58,471
+Copy score 0.02,2,59,471
+Copy score 0.02,2,60,471
+Copy score 0.02,2,61,472
+Copy score 0.02,2,62,472
+Copy score 0.02,2,63,472
+Copy score 0.02,2,64,472
+Copy score 0.02,2,65,472
+Copy score 0.02,2,66,473
+Copy score 0.02,2,67,473
+Copy score 0.02,2,68,473
+Copy score 0.02,2,69,473
+Copy score 0.02,2,70,474
+Copy score 0.02,2,71,474
+Copy score 0.02,2,72,474
+Copy score 0.02,2,73,474
+Copy score 0.02,2,74,474
+Copy score 0.02,2,75,475
+Copy score 0.02,2,76,475
+Copy score 0.02,2,77,475
+Copy score 0.02,2,78,476
+Copy score 0.02,2,79,476
+Copy score 0.02,2,80,477
+Copy score 0.02,2,81,478
+Copy score 0.02,2,82,479
+Copy score 0.02,2,83,479
+Copy score 0.02,2,84,479
+Copy score 0.02,2,85,479
+Copy score 0.02,2,86,479
+Copy score 0.02,2,87,479
+Copy score 0.02,2,88,479
+Copy score 0.02,2,89,479
+Copy score 0.02,2,90,479
+Copy score 0.02,2,91,480
+Copy score 0.02,2,92,480
+Copy score 0.02,2,93,481
+Copy score 0.02,2,94,482
+Copy score 0.02,2,95,482
+Copy score 0.02,2,96,482
+Copy score 0.02,2,97,482
+Copy score 0.02,2,98,482
+Copy score 0.02,2,99,482
+Copy score 0.02,2,100,484
+Copy score 0.02,2,101,484
+Copy score 0.02,2,102,484
+Copy score 0.02,2,103,484
+Copy score 0.02,2,104,484
+Copy score 0.02,2,105,484
+Copy score 0.02,2,106,484
+Copy score 0.02,2,107,485
+Copy score 0.02,2,108,485
+Copy score 0.02,2,109,485
+Copy score 0.02,2,110,485
+Copy score 0.02,2,111,485
+Copy score 0.02,2,112,485
+Copy score 0.02,2,113,485
+Copy score 0.02,2,114,485
+Copy score 0.02,2,115,485
+Copy score 0.02,2,116,485
+Copy score 0.02,2,117,486
+Copy score 0.02,2,118,487
+Copy score 0.02,2,119,487
+Copy score 0.02,2,120,487
+Copy score 0.02,2,121,487
+Copy score 0.02,2,122,488
+Copy score 0.02,2,123,489
+Copy score 0.02,2,124,489
+Copy score 0.02,2,125,489
+Copy score 0.02,2,126,489
+Copy score 0.02,2,127,489
+Copy score 0.02,2,128,489

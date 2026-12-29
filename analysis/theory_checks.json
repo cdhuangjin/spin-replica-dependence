@@ -1,0 +1,187 @@
+{
+  "martingale": [
+    {
+      "kind": "fixed90",
+      "paths": 2048,
+      "steps": 12,
+      "hits": 74,
+      "prob": 0.0361328125,
+      "exact_mean_all_steps": true
+    },
+    {
+      "kind": "varying",
+      "paths": 2048,
+      "steps": 12,
+      "hits": 73,
+      "prob": 0.03564453125,
+      "exact_mean_all_steps": true
+    }
+  ],
+  "mixture": [
+    14.36477072796875,
+    22.572458039757812
+  ],
+  "growth_error": 8.326672684688674e-17,
+  "odds": [
+    {
+      "q": 2,
+      "n": 1,
+      "r": "0",
+      "ordered": 16,
+      "orbits": 9,
+      "float_error": 0.0
+    },
+    {
+      "q": 2,
+      "n": 1,
+      "r": "1/50",
+      "ordered": 16,
+      "orbits": 9,
+      "float_error": 4.163336342344337e-17
+    },
+    {
+      "q": 2,
+      "n": 1,
+      "r": "1/5",
+      "ordered": 16,
+      "orbits": 9,
+      "float_error": 0.0
+    },
+    {
+      "q": 2,
+      "n": 1,
+      "r": "4/5",
+      "ordered": 16,
+      "orbits": 9,
+      "float_error": 0.0
+    },
+    {
+      "q": 2,
+      "n": 2,
+      "r": "0",
+      "ordered": 256,
+      "orbits": 100,
+      "float_error": 0.0
+    },
+    {
+      "q": 2,
+      "n": 2,
+      "r": "1/50",
+      "ordered": 256,
+      "orbits": 100,
+      "float_error": 8.326672684688674e-17
+    },
+    {
+      "q": 2,
+      "n": 2,
+      "r": "1/5",
+      "ordered": 256,
+      "orbits": 100,
+      "float_error": 1.1102230246251565e-16
+    },
+    {
+      "q": 2,
+      "n": 2,
+      "r": "4/5",
+      "ordered": 256,
+      "orbits": 100,
+      "float_error": 0.0
+    },
+    {
+      "q": 2,
+      "n": 3,
+      "r": "0",
+      "ordered": 4096,
+      "orbits": 1296,
+      "float_error": 0.0
+    },
+    {
+      "q": 2,
+      "n": 3,
+      "r": "1/50",
+      "ordered": 4096,
+      "orbits": 1296,
+      "float_error": 1.3877787807814457e-16
+    },
+    {
+      "q": 2,
+      "n": 3,
+      "r": "1/5",
+      "ordered": 4096,
+      "orbits": 1296,
+      "float_error": 1.1102230246251565e-16
+    },
+    {
+      "q": 2,
+      "n": 3,
+      "r": "4/5",
+      "ordered": 4096,
+      "orbits": 1296,
+      "float_error": 0.0
+    },
+    {
+      "q": 3,
+      "n": 1,
+      "r": "0",
+      "ordered": 81,
+      "orbits": 36,
+      "float_error": 0.0
+    },
+    {
+      "q": 3,
+      "n": 1,
+      "r": "1/50",
+      "ordered": 81,
+      "orbits": 36,
+      "float_error": 6.245004513516506e-17
+    },
+    {
+      "q": 3,
+      "n": 1,
+      "r": "1/5",
+      "ordered": 81,
+      "orbits": 36,
+      "float_error": 0.0
+    },
+    {
+      "q": 3,
+      "n": 1,
+      "r": "4/5",
+      "ordered": 81,
+      "orbits": 36,
+      "float_error": 1.1102230246251565e-16
+    },
+    {
+      "q": 3,
+      "n": 2,
+      "r": "0",
+      "ordered": 6561,
+      "orbits": 2025,
+      "float_error": 0.0
+    },
+    {
+      "q": 3,
+      "n": 2,
+      "r": "1/50",
+      "ordered": 6561,
+      "orbits": 2025,
+      "float_error": 1.1102230246251565e-16
+    },
+    {
+      "q": 3,
+      "n": 2,
+      "r": "1/5",
+      "ordered": 6561,
+      "orbits": 2025,
+      "float_error": 1.1102230246251565e-16
+    },
+    {
+      "q": 3,
+      "n": 2,
+      "r": "4/5",
+      "ordered": 6561,
+      "orbits": 2025,
+      "float_error": 1.1102230246251565e-16
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "streams": 1712,
+  "arm_rows": 2012,
+  "archived_fits": 73,
+  "training_quartets": 18048,
+  "discrete_comparisons": 19700,
+  "continuous_comparisons": 6036,
+  "agreement": true,
+  "uniform_heat_bath": "CPU replay of CUDA formula"
+}

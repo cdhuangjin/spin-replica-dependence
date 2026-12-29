@@ -1,0 +1,259 @@
+[
+  {
+    "study": "Initial CPU",
+    "new_fit_paths": [
+      "initial/dwave_sys4",
+      "initial/ising_crit",
+      "initial/new_barth4",
+      "initial/new_ca-GrQc",
+      "initial/new_can_268",
+      "initial/qoblib11"
+    ],
+    "reused_fit_paths": [],
+    "new_training_keys": [
+      "30122400_0_0_0_0",
+      "30122400_1_0_0_0",
+      "30122400_2_0_0_0",
+      "30122400_3_0_0_0",
+      "30122400_4_0_0_0",
+      "30122400_5_0_0_0"
+    ]
+  },
+  {
+    "study": "Expanded CPU",
+    "new_fit_paths": [
+      "expanded/dwave_sys4",
+      "expanded/ising_crit",
+      "expanded/new2_CollegeMsg",
+      "expanded/new2_bcspwr06",
+      "expanded/new2_ca-HepTh",
+      "expanded/new2_commanche_dual",
+      "expanded/new_barth4",
+      "expanded/new_ca-GrQc",
+      "expanded/new_can_268",
+      "expanded/qoblib11"
+    ],
+    "reused_fit_paths": [],
+    "new_training_keys": [
+      "30122520_0_0_0_0",
+      "30122520_1_0_0_0",
+      "30122520_2_0_0_0",
+      "30122520_3_0_0_0",
+      "30122520_4_0_0_0",
+      "30122520_5_0_0_0",
+      "30122520_6_0_0_0",
+      "30122520_7_0_0_0",
+      "30122520_8_0_0_0",
+      "30122520_9_0_0_0"
+    ]
+  },
+  {
+    "study": "Expanded GPU",
+    "new_fit_paths": [
+      "cuda/dwave_sys4",
+      "cuda/ising_crit",
+      "cuda/new2_CollegeMsg",
+      "cuda/new2_bcspwr06",
+      "cuda/new2_ca-HepTh",
+      "cuda/new2_commanche_dual",
+      "cuda/new_barth4",
+      "cuda/new_ca-GrQc",
+      "cuda/new_can_268"
+    ],
+    "reused_fit_paths": [],
+    "new_training_keys": [
+      "30122500_0_0_0_0",
+      "30122500_1_0_0_0",
+      "30122500_2_0_0_0",
+      "30122500_3_0_0_0",
+      "30122500_4_0_0_0",
+      "30122500_6_0_0_0",
+      "30122500_7_0_0_0",
+      "30122500_8_0_0_0",
+      "30122500_9_0_0_0"
+    ]
+  },
+  {
+    "study": "CPU to GPU",
+    "new_fit_paths": [],
+    "reused_fit_paths": [
+      "initial/dwave_sys4",
+      "initial/ising_crit",
+      "initial/new_barth4",
+      "initial/new_ca-GrQc",
+      "initial/new_can_268"
+    ],
+    "new_training_keys": []
+  },
+  {
+    "study": "GPU to CPU",
+    "new_fit_paths": [],
+    "reused_fit_paths": [
+      "cuda/dwave_sys4",
+      "cuda/ising_crit",
+      "cuda/new_barth4",
+      "cuda/new_ca-GrQc",
+      "cuda/new_can_268"
+    ],
+    "new_training_keys": []
+  },
+  {
+    "study": "Rate study",
+    "new_fit_paths": [],
+    "reused_fit_paths": [
+      "expanded/dwave_sys4",
+      "expanded/new2_ca-HepTh",
+      "expanded/new2_commanche_dual",
+      "expanded/new_can_268",
+      "expanded/qoblib11"
+    ],
+    "new_training_keys": []
+  },
+  {
+    "study": "Permuted and null labels",
+    "new_fit_paths": [
+      "training/dwave_sys4/feature_ablation/full",
+      "training/dwave_sys4/null_trained",
+      "training/dwave_sys4/shuffled",
+      "training/new2_ca-HepTh/feature_ablation/full",
+      "training/new2_ca-HepTh/null_trained",
+      "training/new2_ca-HepTh/shuffled",
+      "training/new2_commanche_dual/feature_ablation/full",
+      "training/new2_commanche_dual/null_trained",
+      "training/new2_commanche_dual/shuffled",
+      "training/new_can_268/feature_ablation/full",
+      "training/new_can_268/null_trained",
+      "training/new_can_268/shuffled"
+    ],
+    "reused_fit_paths": [],
+    "new_training_keys": [
+      "30122610_2_0_0_0",
+      "30122610_4_0_0_0",
+      "30122610_6_0_0_0",
+      "30122610_8_0_0_0",
+      "30122612_2_0_0_0",
+      "30122612_4_0_0_0",
+      "30122612_6_0_0_0",
+      "30122612_8_0_0_0"
+    ]
+  },
+  {
+    "study": "Exploratory centering",
+    "new_fit_paths": [
+      "post/dwave_sys4",
+      "post/new2_ca-HepTh",
+      "post/new2_commanche_dual",
+      "post/new_can_268"
+    ],
+    "reused_fit_paths": [
+      "training/dwave_sys4/feature_ablation/full",
+      "training/dwave_sys4/shuffled",
+      "training/new2_ca-HepTh/feature_ablation/full",
+      "training/new2_ca-HepTh/shuffled",
+      "training/new2_commanche_dual/feature_ablation/full",
+      "training/new2_commanche_dual/shuffled",
+      "training/new_can_268/feature_ablation/full",
+      "training/new_can_268/shuffled"
+    ],
+    "new_training_keys": []
+  },
+  {
+    "study": "Feature comparison",
+    "new_fit_paths": [
+      "training/dwave_sys4/feature_ablation/mag_only",
+      "training/dwave_sys4/feature_ablation/overlap_only",
+      "training/new2_ca-HepTh/feature_ablation/mag_only",
+      "training/new2_ca-HepTh/feature_ablation/overlap_only",
+      "training/new2_commanche_dual/feature_ablation/mag_only",
+      "training/new2_commanche_dual/feature_ablation/overlap_only",
+      "training/new_can_268/feature_ablation/mag_only",
+      "training/new_can_268/feature_ablation/overlap_only"
+    ],
+    "reused_fit_paths": [
+      "training/dwave_sys4/feature_ablation/full",
+      "training/new2_ca-HepTh/feature_ablation/full",
+      "training/new2_commanche_dual/feature_ablation/full",
+      "training/new_can_268/feature_ablation/full"
+    ],
+    "new_training_keys": []
+  },
+  {
+    "study": "Training sizes",
+    "new_fit_paths": [
+      "training/dwave_sys4/size_curve/128",
+      "training/dwave_sys4/size_curve/384",
+      "training/dwave_sys4/size_curve/64",
+      "training/new2_ca-HepTh/size_curve/128",
+      "training/new2_ca-HepTh/size_curve/384",
+      "training/new2_ca-HepTh/size_curve/64",
+      "training/new2_commanche_dual/size_curve/128",
+      "training/new2_commanche_dual/size_curve/384",
+      "training/new2_commanche_dual/size_curve/64",
+      "training/new_can_268/size_curve/128",
+      "training/new_can_268/size_curve/384",
+      "training/new_can_268/size_curve/64"
+    ],
+    "reused_fit_paths": [],
+    "new_training_keys": [
+      "30122630_2_0_0_0",
+      "30122630_4_0_0_0",
+      "30122630_6_0_0_0",
+      "30122630_8_0_0_0",
+      "30122631_2_0_0_0",
+      "30122631_4_0_0_0",
+      "30122631_6_0_0_0",
+      "30122631_8_0_0_0",
+      "30122632_2_0_0_0",
+      "30122632_4_0_0_0",
+      "30122632_6_0_0_0",
+      "30122632_8_0_0_0"
+    ]
+  },
+  {
+    "study": "Fresh centering",
+    "new_fit_paths": [
+      "fresh/dwave_sys4/centered_shuffle",
+      "fresh/dwave_sys4/full_refit",
+      "fresh/new2_ca-HepTh/centered_shuffle",
+      "fresh/new2_ca-HepTh/full_refit",
+      "fresh/new2_commanche_dual/centered_shuffle",
+      "fresh/new2_commanche_dual/full_refit",
+      "fresh/new_can_268/centered_shuffle",
+      "fresh/new_can_268/full_refit"
+    ],
+    "reused_fit_paths": [],
+    "new_training_keys": [
+      "0_2_0_0_0",
+      "0_4_0_0_0",
+      "0_6_0_0_0",
+      "0_8_0_0_0"
+    ]
+  },
+  {
+    "study": "Additional graphs",
+    "new_fit_paths": [
+      "extension/new3_bcspwr07/fit",
+      "extension/new3_shuttle_eddy/fit",
+      "extension/new3_skirt/fit",
+      "extension/new3_wiki-Vote/fit"
+    ],
+    "reused_fit_paths": [],
+    "new_training_keys": [
+      "0_10_0_0_0",
+      "0_11_0_0_0",
+      "0_12_0_0_0",
+      "0_13_0_0_0"
+    ]
+  },
+  {
+    "study": "New seeds",
+    "new_fit_paths": [],
+    "reused_fit_paths": [
+      "extension/new3_bcspwr07/fit",
+      "extension/new3_shuttle_eddy/fit",
+      "extension/new3_skirt/fit",
+      "extension/new3_wiki-Vote/fit"
+    ],
+    "new_training_keys": []
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "url": "https://api.github.com/repos/bstabler/TransportationNetworks",
+  "ref": "d1639b4e",
+  "sha": "d1639b4ef218c17928ba573e806ddf8ba5e7ae6d",
+  "files": [
+    {
+      "path": "Anaheim/Anaheim_net.tntp",
+      "blob": "1a5600ffb343b9b391dab59a28b39d2a2869b645",
+      "match": true
+    },
+    {
+      "path": "Berlin-Tiergarten/berlin-tiergarten_net.tntp",
+      "blob": "24c242fab3cdedf2012b30f03580d702561a324a",
+      "match": true
+    },
+    {
+      "path": "Winnipeg/Winnipeg_net.tntp",
+      "blob": "192e371f68a79d9b8122ef7a627062a2c052123b",
+      "match": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+tag,study,samples,quartets,fits,streams,records,reused_fits_from
+30122401,Initial CPU,6,2304,6,42,42,
+30122521,Expanded CPU,10,3840,10,70,70,
+30122501,Expanded GPU,9,3456,9,63,63,
+30122502,CPU to GPU,0,0,0,35,35,Initial CPU
+30122624,GPU to CPU,0,0,0,70,70,Expanded GPU
+30122600,Rate study,0,0,0,900,900,Expanded CPU
+30122621,Permuted and null labels,8,3072,12,36,108,
+30122625,Exploratory centering,0,0,4,36,108,Permuted and null labels
+30122622,Feature comparison,0,0,8,36,108,Permuted and null labels
+30122623,Training sizes,12,2304,12,24,72,
+30122701,Fresh centering,4,1536,8,36,72,
+30122711,Additional graphs,4,1536,4,84,84,
+30122801,New seeds,0,0,0,280,280,Additional graphs

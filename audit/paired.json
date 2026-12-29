@@ -1,0 +1,23 @@
+{
+  "first": {
+    "hits": [
+      19,
+      488,
+      1,
+      4,
+      507,
+      20,
+      435
+    ],
+    "difference_pp": 95.1171875,
+    "mcse_pp": 0.9906100866851062,
+    "exact_rank_paths": 4096
+  },
+  "separate": {
+    "relative_increase_pct": 4.212155209332959,
+    "mcse_pp": 0.2746233297147027,
+    "site": 45,
+    "edge": 881,
+    "n": 1024
+  }
+}

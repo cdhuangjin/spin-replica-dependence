@@ -1,0 +1,41 @@
+{
+  "files": 74,
+  "input_registry": "e034711c89d86eeeacd4b6e97a827ca2944902b25c20e0e454af0145f8e115af",
+  "steps": [
+    "legacy_replay",
+    "sources",
+    "graphs",
+    "lineage",
+    "finite",
+    "paired",
+    "stats",
+    "crosscheck",
+    "scales",
+    "local",
+    "bootstrap",
+    "fixed"
+  ],
+  "regenerated_tables_and_logs": [
+    "bootstrap.csv",
+    "by_graph.csv",
+    "conditional.csv",
+    "contrasts.csv",
+    "effects.csv",
+    "fixed_replay.csv",
+    "gibbs_pairs.csv",
+    "gibbs_precision.csv",
+    "graphs.csv",
+    "levels.csv",
+    "lineage.csv",
+    "local_systems.csv",
+    "overlap.csv",
+    "scales.csv",
+    "sources.csv",
+    "legacy.json",
+    "finite.json",
+    "lineage_detail.json",
+    "paired.json"
+  ],
+  "raw_source_files": 8,
+  "python": "3.12.10"
+}
