@@ -1,0 +1,8 @@
+{
+  "local_time": "2026-12-29T23:58:37.4438497+08:00",
+  "sha256": {
+    "extension/PLAN.md": "afed6d84290964861872dc46f53b1205f9f5e92385478113769325efd480c7f7",
+    "extension/generate_locality.py": "263f7ad79b8aad19c6056e9d8bfb85f485b3c99bbf2501ee150e36ea137eef43",
+    "samplers/public/objectives.py": "5fe2f2a777b5c8e63a112b5d6c365595a29365b8ab9512f5e45b46666bbb9e05"
+  }
+}

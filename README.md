@@ -1,10 +1,14 @@
 # Shared randomness in parallel spin simulations
 
-Simulation observations and analysis code for *Detecting shared randomness from final spin configurations in parallel Monte Carlo simulations*. Version 1.0.0.
+Simulation observations and analysis code for *Pair-specific dependence and energy covariance in parallel spin simulations*. Version 2.0.0.
 
 The study compares two prespecified pairings of four labelled terminal configurations. The basic sampling unit for uncertainty is a stream, with comparisons paired within stream and stratified by fixed system. The experimental sharing interventions were controlled. They do not establish how frequently unplanned seed collisions occur.
 
-## Reproduce the statistics
+## Spatial tests and matched comparisons
+
+Start with the [spatial analysis guide](extension/README.md) for the new 96-stream study, the matched endpoint replay and the post hoc sensitivity checks. These scripts run separately from the earlier analyses. [Table 3 results](extension/reference/locality.csv) include the original family of 35 contrasts. Earlier data and their replay remain available in this version and at tag v1.0.0.
+
+## Reproduce the earlier statistics
 
 Use a fresh environment with 64-bit Python 3.12.10. Run from this directory. Choose a new output directory outside this repository. No GPU or external data are needed to replay the retained observations.
 
