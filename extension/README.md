@@ -6,7 +6,9 @@ From the repository root use the pinned environment in requirements.txt. Keep as
 python -B extension/analyze.py --out ../spatial
 python -B extension/matched.py --out ../fixed --jobs 6
 python -B extension/sensitivity.py ../sensitivity
-python -B extension/verify.py ../spatial ../fixed ../sensitivity
+python -B extension/ratio_check.py ../ratio
+python -B extension/short_fixed.py ../short
+python -B extension/verify.py ../spatial ../fixed ../sensitivity ../ratio ../short
 ```
 
 The original analysis in reproduce.py is separate. See PLAN.md for the plan recorded locally before new outcomes. The freeze records the generator and objective loader used at that point. Processing of earlier samples was retrospective. There was no public preregistration. The subsequent two-bond example, joint components, studentized tail checks, leave-one-out checks and visit versus run total comparison are post hoc. Code and its outputs are provided to distinguish the analyses.
@@ -18,6 +20,25 @@ The original analysis in reproduce.py is separate. See PLAN.md for the plan reco
 3. See reference/locality.csv for the 35 intervals in Table 3. Entries ending in 4 use G11 only. The percentile columns are marginal descriptive intervals. Reference bounds, alignment and matched CSV files correspond to Tables S34, S35 and S36. For the alignment settings, 0 through 4 stand for visit, 16, 128, sweep, run. Reference joint gives the full descriptive decomposition and standard errors in S37. Parts contains point estimates. Tails uses common-scale numerators for sensitivity, and total uses the earlier 128-quartet streams. Scaled contributions and differences are in percentage points.
 4. The archived designated inputs for matched.py are in analysis. Controls contains the synthetic C and D arrays for independence (0) and within-bank sharing (1). The observed order belongs to the inclusive upper tail. Each count array has dimensions system by stream by statistic (C,D,O). Hits have counts at most 100. Stream prefixes reuse data. The optional --archive conversion in matched.py is only for preparing the control arrays from the author archive. Normal replay needs no such input.
 
+## Paired ratio sensitivity
+
+Version 2.1.0 adds a post hoc check of the full ratios and paired differences. The earlier tails file uses the stream numerators. The new ratio_check file gives both primary and studentized bootstrap intervals (200,000 common-stream resamples per system, 0.025/35 in each tail), the range of deletion limits, and the number of classifications that change upon removing one stream. The ratio_deletions file lists all 3,360 results by system, contrast and omitted stream (zero-based). Each row uses the remaining 95 complete streams and 94 degrees of freedom. No deletion alters a reported primary estimate. The 96 deletions within a cell share data.
+
+## Public sampler at 128 quartets
+
+The short_fixed.py script checks every original fixed C count at 128 for both updates using their original keys. It then reuses the same sign vectors across both kernels and all three scores. These are the original Metropolis vectors, so the Gibbs counts can differ from those in Table S33. The check is retrospective. In short_fixed.csv, MC, MD, MO denote the Metropolis counts and GC, GD, GO denote Gibbs. The paired effect in points is 100 times the mean of (GD minus GC) minus (MD minus MC) using stream indicators. Each condition has 512 streams, stratified over eight graphs. Conditions 0, 1, 2, 3 denote independence, within-bank copying at 20%, designated copying at 20% and full designated copying. In short_counts.npz each condition contains counts indexed by graph, kernel (Metropolis, Gibbs), stream and score (C, D, O). The short_controls.npz arrays store derived C and D values only, indexed by score, stream, quartet for each condition, graph and kernel. Condition 2 uses the existing analysis/api files. No source graph archive is redistributed.
+
+## Regenerating the local Gibbs comparison
+
+To check Section S8.4 use original graphs 0 to 3 from audit/sources.csv, dimod 0.12.24 and the pinned analysis packages. No Ocean sampler or GPU is needed for this local comparison. The first command tests a single stream. The second verifies all 2,560 local evaluation streams and saves a CSV to compare with extension/gibbs_inputs.csv.
+
+```
+python -B extension/gibbs_replay.py --data /data/root --one --out ../one.csv
+python -B extension/gibbs_replay.py --data /data/root --out ../gibbs_inputs.csv
+```
+
+For graph 0, condition 3, stream 0 the PCG64 seed sequence is [31122831,0,3,0]. Expected SHA-256 for the stream inputs is 920837104e58175c6d7ae24c6e856aca01f8c2a6706c81d972b50edc95ebc1e9. In this study the condition order is independent, within-bank 20%, designated 5%, designated 20%, designated 100%. The input digest uses the 128 by 2 mask in unsigned bytes, the 128 by 4 assigned-before-copy base keys in little-endian signed 64-bit integers, then each quartet's four starts (signed bytes) and post-copy four by eight by n uniform array (little-endian float64), all row-major. These are new reconstruction digests. The older archive retains sharing counts and nine terminal summaries per quartet, not a complete log of random arrays. The same reconstructed starts and tape are used in both local programs. This replay excludes training and compiled trajectories. Floating point differences across platforms may affect threshold comparisons.
+
 ## Optional reconstruction
 
 Recover the eight files listed in audit/sources.csv as described in the root README. For simulation generation also install dwave-samplers==1.9.0 and dimod==0.12.24. Reference simulation used Python 3.12.10 on Windows x64. Use a new empty output directory since generation resumes completed batches. A different sampler version or floating point environment may change exact paths.
@@ -26,7 +47,7 @@ Recover the eight files listed in audit/sources.csv as described in the root REA
 python -B extension/geometry.py /data/root
 python -B extension/inputs.py /data/root ../pairs.csv
 python -B extension/generate_locality.py --data /data/root --out ../trajectories --jobs 6
-python -B extension/verify.py ../spatial ../fixed ../sensitivity ../trajectories
+python -B extension/verify.py ../spatial ../fixed ../sensitivity ../ratio ../short ../trajectories
 ```
 
 Compare geometry output and the pairs file to geometry.csv and pairs.csv. The verifier compares regenerated numerical arrays exactly, and tabular values with a small floating point tolerance. It checks the trajectories only if the optional fresh.npz is supplied. It does not certify generality beyond these systems.
