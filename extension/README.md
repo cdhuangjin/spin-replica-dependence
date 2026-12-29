@@ -13,6 +13,25 @@ python -B extension/verify.py ../spatial ../fixed ../sensitivity ../ratio ../sho
 
 The original analysis in reproduce.py is separate. See PLAN.md for the plan recorded locally before new outcomes. The freeze records the generator and objective loader used at that point. Processing of earlier samples was retrospective. There was no public preregistration. The subsequent two-bond example, joint components, studentized tail checks, leave-one-out checks and visit versus run total comparison are post hoc. Code and its outputs are provided to distinguish the analyses.
 
+## Graph-free checks in version 2.2.0
+
+Run from the repository root. These checks use separate expected tables under extension/checks, so they do not change the earlier spatial reference set.
+
+```
+python -B extension/bond_check.py ../bonds.csv
+python -B extension/check_design.py --out ../design.csv
+python -B extension/check_design.py --full --jobs 4 --out ../design_full.csv
+python -B extension/product_rank.py ../products.csv
+```
+
+The first command enumerates both disconnected bond orders and both draw schedules. Each row contains the four joint counts of terminal bond products in one replica over 64 equiprobable initial-product and tape combinations. The last two columns give the covariance of conditional means over tapes and the sum for two ordered pairs at full sharing. Compare with [bonds.csv](checks/bonds.csv).
+
+The second and third commands require only NumPy in addition to the Python standard library. Both reconstruct the full mask and compare all 2,560 sets of base simulation keys by SHA-256. The quick command additionally regenerates post-copy random arrays for one Z8 example. The full command does so for all evaluation streams. Compare either table with [design.csv](checks/design.csv). Varying pair streams counts the pair positions within streams that took both mask values over the 128 quartets. The masks describe a simulation intervention.
+
+The final command checks Tables S27 and S28 against [products.csv](checks/products.csv). Files in products contain two integer energy differences per quartet, indexed by graph, stream, quartet and bank. The cost_hit array is indexed by graph, stream, endpoint (128, 512 and where available 4096), rule (Product, Product online) and field (cost, hit). Here the condition codes are 0 independent, 1 within-bank 20%, 2 designated 20% and 3 designated 100%. Only 0 and 2 have the longest endpoint. Misses cost the full horizon. Convert each difference to a Python integer before multiplying. Of 4,718,592 unhalved products, 1,932,228 exceed 2**63-1 in absolute value. The inclusive ranking uses exact absolute values. Both decisions and costs must agree in all 10,240 comparisons.
+
+The design_inputs.npz data are derived from the original local evaluation records. The Boolean mask has axes graph (4), condition (5), stream (128), quartet (128) and pair (2). The base_sha256 array has the first three axes and stores a digest of each original 128 by 4 little-endian signed 64-bit base simulation seed array. Conditions in this archive follow the Gibbs order below. The source records contain masks, base seeds and summaries. Starts and uniform tapes are reconstructed from the generator sequence. Post-copy hashes in gibbs_inputs.csv are reconstruction digests and were not recorded when the trajectories were originally simulated. The graph-based script below additionally checks terminal summaries.
+
 ## Data and output guide
 
 1. The graph index is Z8, Glass678, G11, Anaheim, ACTIVSg500, RTE1888, Berlin-Tiergarten, Winnipeg in that order, starting at zero. Geometry gives exact maximum line graph neighborhood sizes excluding the central edge. The pairs file counts ordered pairs.
@@ -37,7 +56,7 @@ python -B extension/gibbs_replay.py --data /data/root --one --out ../one.csv
 python -B extension/gibbs_replay.py --data /data/root --out ../gibbs_inputs.csv
 ```
 
-For graph 0, condition 3, stream 0 the PCG64 seed sequence is [31122831,0,3,0]. Expected SHA-256 for the stream inputs is 920837104e58175c6d7ae24c6e856aca01f8c2a6706c81d972b50edc95ebc1e9. In this study the condition order is independent, within-bank 20%, designated 5%, designated 20%, designated 100%. The input digest uses the 128 by 2 mask in unsigned bytes, the 128 by 4 assigned-before-copy base keys in little-endian signed 64-bit integers, then each quartet's four starts (signed bytes) and post-copy four by eight by n uniform array (little-endian float64), all row-major. These are new reconstruction digests. The older archive retains sharing counts and nine terminal summaries per quartet, not a complete log of random arrays. The same reconstructed starts and tape are used in both local programs. This replay excludes training and compiled trajectories. Floating point differences across platforms may affect threshold comparisons.
+For graph 0, condition 3, stream 0 the PCG64 seed sequence is [31122831,0,3,0]. Expected SHA-256 for the stream inputs is 920837104e58175c6d7ae24c6e856aca01f8c2a6706c81d972b50edc95ebc1e9. In this study the condition order is independent, within-bank 20%, designated 5%, designated 20%, designated 100%. The input digest uses the 128 by 2 mask in unsigned bytes, the 128 by 4 assigned-before-copy base keys in little-endian signed 64-bit integers, then each quartet's four starts (signed bytes) and post-copy four by eight by n uniform array (little-endian float64), all row-major. These are new reconstruction digests. The archive retains the original masks and pre-copy keys as well as nine terminal summaries per program and quartet. It has no complete log of initial spins or uniform arrays. This release includes the masks and hashes of the pre-copy keys. The same reconstructed starts and tape are used in both local programs. This replay excludes training and compiled trajectories. Floating point differences across platforms may affect threshold comparisons.
 
 ## Optional reconstruction
 

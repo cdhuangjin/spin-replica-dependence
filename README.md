@@ -1,12 +1,14 @@
 # Shared randomness in parallel spin simulations
 
-Simulation observations and analysis code for *Pair-specific dependence and energy covariance in parallel spin simulations*. Version 2.1.0.
+Simulation observations and analysis code for *Pair-specific dependence and energy covariance in parallel spin simulations*. Version 2.2.0.
 
 The study compares two prespecified pairings of four labelled terminal configurations. The basic sampling unit for uncertainty is a stream, with comparisons paired within stream and stratified by fixed system. The experimental sharing interventions were controlled. They do not establish how frequently unplanned seed collisions occur.
 
 ## Spatial tests and matched comparisons
 
-This version adds a [paired check of the reported ratios](extension/reference/ratio_check.csv) with 200,000 resamples per system and all single-stream deletions. It also adds [paired Gibbs input reconstruction](extension/gibbs_replay.py) and [short-endpoint randomizations](extension/reference/short_fixed.csv). The original decision family and data remain unchanged.
+Version 2.2.0 adds three checks requiring no third-party graphs. [Exact enumeration](extension/bond_check.py) separates within-replica independence from cross-replica covariance. [Input verification](extension/check_design.py) compares all evaluation masks and base-key digests with the original design and can regenerate the 2,560 post-copy input digests. [Exact product ranks](extension/product_rank.py) checks the alarm indicators and observation costs for both product rules at every available endpoint. Commands and expected outputs appear in the [reproduction guide](extension/README.md).
+
+Version 2.1.0 introduced a [paired check of the reported ratios](extension/reference/ratio_check.csv) with 200,000 resamples per system and all single-stream deletions. It also adds [paired Gibbs input reconstruction](extension/gibbs_replay.py) and [short-endpoint randomizations](extension/reference/short_fixed.csv). The original decision family and data remain unchanged.
 
 Start with the [spatial analysis guide](extension/README.md) for the new 96-stream study, the matched endpoint replay and the post hoc sensitivity checks. These scripts run separately from the earlier analyses. [Table 3 results](extension/reference/locality.csv) include the original family of 35 contrasts. Earlier data and their replay remain available in this version and at tag v1.0.0.
 

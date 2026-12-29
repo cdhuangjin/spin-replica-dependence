@@ -1,0 +1,5 @@
+order,allocation,negative_negative,negative_positive,positive_negative,positive_positive,mean1,mean2,mean_product,cross_covariance,ordered_sum
+1122,visit,25,15,15,9,-1/4,-1/4,1/16,0,0
+1122,run,25,15,15,9,-1/4,-1/4,3/32,1/32,1/16
+1212,visit,25,15,15,9,-1/4,-1/4,1/16,0,0
+1212,run,25,15,15,9,-1/4,-1/4,13/64,9/64,9/32
