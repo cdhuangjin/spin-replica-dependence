@@ -70,3 +70,31 @@ python -B extension/verify.py ../spatial ../fixed ../sensitivity ../ratio ../sho
 ```
 
 Compare geometry output and the pairs file to geometry.csv and pairs.csv. The verifier compares regenerated numerical arrays exactly, and tabular values with a small floating point tolerance. It checks the trajectories only if the optional fresh.npz is supplied. It does not certify generality beyond these systems.
+
+
+## Draw allocation and alarm replay
+
+Use schedule_check.py with --out and a new CSV path. The schedule_summary.npz arrays contain observations derived from the archived schedules. They do not contain raw third-party graphs. The original protocol and program hashes are in analysis/cursors/spec.json. The two protocols for sampling masks in this repository have different condition numbers. In this file the first four axes are:
+
+1. Condition 0 independent, 1 within-bank copying at 20%, 2 designated copying at 20%, 3 designated copying at 100%.
+2. System in the eight-system order above.
+3. Stream 0 to 95. Schedules for the same stream are paired.
+4. Block size one visit, 16 visits, 128 visits, one sweep, or one run.
+
+The remaining axes are:
+
+- cvd has three entries. These are within-stream means over 128 quartets of total covariance score C, marginal variance score V and same-edge score D. Cross-edge score O is C minus D. Divide each system's means by its own mean V, then average the eight ratios. The within-bank control keeps the original designated labels for these scores.
+- reads contains the count of joint reads in copied pairs and the subset consulting the same position. Pool counts across systems before dividing. Under independent inputs there are no copied pairs and the percentage is undefined.
+- signed has 128 quartets by two integer contrasts in fixed order, unweighted edge then site. Use inclusive magnitude ranks and a stake fraction of 0.90. A tie has unit factor.
+- dec has two rules in this same order by two fields, restricted cost and alarm indicator. A miss costs 128. Both rules are followed separately on each stream. The 30,720 checks are paired rule-path records across 3,072 stream inputs.
+
+The extra arrays permit replay of the alarm decisions and reproduction of the reported aggregates. Regenerating draw indices or terminal states from the original simulation is a separate task. The earlier condition_2.npz file is retained unchanged as a cross-check.
+
+## Replay coverage in 2.4.0
+
+- analysis/observations.npz, reported.csv and frozen_stats.json supply the training and evaluation summaries, reference decisions and check statistics read by analysis/replay.py. These are separate from analysis/annealing/observations.npz. Table 3 can be replayed from contrasts. The plotting file figure_data/refits_values.csv contains selected group means only. Use extension/refits.npz for the full Table S17 including Within rows. Its axes are system, fit, method in table order, paired stream and cost then hit at r = 0.02. refit_check.py recomputes all reported statistics from decisions without retraining.
+- kernels.npz uses four systems, five conditions (independent, within-bank 20%, designated 5%, 20%, 100%), 128 paired stream indices, six programs (flip, fixed, skipped, field, Ocean Gibbs, Ocean Metropolis), and 128 quartets. Signed contrasts are site, edge, squared overlap, quarter and four permutations. The two extra decisions average four permuted capitals or the site and edge capitals. All cost_hit arrays put restricted cost before the hit flag. The mask and skipped-draw reads omit the program axis. For each quartet and each of two pairs, reads holds the joint and same-index counts before selection by mask. The subset indices and four vertex permutations are zero based. The size arrays give vertex and edge counts, and overlap records the retained undirected edges. Recompute the latter with provider graphs in their original order.
+- energy0 through energy3 correspond to independent, within-bank 20%, designated 20% and designated 100%. Each uses eight systems and 64 streams per system in the same order as products/condition*.npz. Signed site and edge contrasts and the distance score in integer energy grid units share all three indices with those energy differences. The last axes for decisions are horizon (128, 512 and, where available, 4096), method in table order and cost then hit. Use exact integers for products.
+- paired_local.py treats each full stream as one unit and uses equal system weights. It reads separate alarm and variance samples. These comparisons are descriptive. A zero residual in the energy contrast gives no information about equality of spin configurations.
+
+Tables S25, S27, S28 and S30 can be checked from signed contrasts and derived observations. The archived inputs are sufficient for decision replay, not a trajectory-level reconstruction of every simulation. Original third-party graphs are excluded.

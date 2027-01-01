@@ -1,8 +1,16 @@
 # Shared randomness in parallel spin simulations
 
-Simulation observations and analysis code for *Spin inversion and energy covariance in Monte Carlo replicas with shared random numbers*. Version 2.3.0.
+Simulation observations and analysis code for *Spin inversion and energy covariance in Monte Carlo replicas with shared random numbers*. Version 2.4.0.
 
 The study compares two prespecified pairings of four labelled terminal configurations. The basic sampling unit for uncertainty is a stream, with comparisons paired within stream and stratified by fixed system. The experimental sharing interventions were controlled. They do not establish how frequently unplanned seed collisions occur.
+
+## Reproduce the draw allocation comparison
+
+Version 2.4.0 provides the [stream-level inputs](extension/schedule_summary.npz) and an [exact signed-rank replay](extension/schedule_check.py) for all 20 rows of Supplementary Table S30. The previous release included state contrasts for the designated 20% condition and aggregate results for the other conditions. The new file was extracted from the same retained simulations. No new systems or trajectories were used. Install the dependencies in requirements.txt, then run from the repository root with a new output filename.
+
+    python -B extension/schedule_check.py --out ../schedule.csv
+
+Figure 4A uses condition 2. The program checks the archived alarm and cost of each of two rules on every path before reporting counts. It computes the two denominators separately. At block length 16 the percentage of joint reads using the same position barely changes when the designated sharing probability rises from 0.20 to 1, whereas edge alarms increase from 198 to 755 of 768 streams. The [data guide](extension/README.md) gives the axis order, units and control definitions. The spatial analysis now reads the recorded edge field directly, replacing a data-dependent column lookup without changing any estimates.
 
 ## Check the main estimates
 
@@ -60,3 +68,15 @@ python -B reproduce.py --out ../spin-with-graphs --data /path/to/data-root
 ```
 
 This also checks the original file and ordered coupling digests. Third-party datasets are excluded. This release supports replay of the reported statistical analyses from retained simulation outputs. It does not rerun the original device benchmarks or every sampler from raw data. No manuscript or author correspondence is distributed here.
+
+## Replay coverage in 2.4.0
+
+Run these commands from the repository root, using fresh output paths. The original [local plans](extension/plans/README.md) identify prespecified comparisons. The [array guide](extension/README.md) describes the retained simulation outputs and their limits.
+
+    python -B analysis/replay.py --out ../site-results
+    python -B extension/refit_check.py ../refits.csv
+    python -B extension/paired_local.py
+    python -B extension/kernel_check.py ../kernels.csv
+    python -B extension/energy_check.py ../energy.csv
+
+The commands respectively refit and check the 4,096-stream site study (Table 3), compute Table S17 from archived decisions, reproduce the two descriptive paired comparisons and the full-sharing residual counts, verify Table S25 and verify Tables S27 and S28. For an independent topology check append the same original dataset root used by samplers/public/objectives.py after ../kernels.csv. The base check regenerates the subset and permutation indices without downloading graphs. Run with assertions enabled. Each test uses the same archived samples as the corresponding paper table.

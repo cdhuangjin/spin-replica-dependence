@@ -2031,3 +2031,57 @@ Array dimensions and NumPy data types in each compressed observation file. The r
 | analysis/variance/system3.npz | spin | (4, 256, 4, 128, 4) | int16 |
 | analysis/variance/system3.npz | stats | (4, 256, 4, 128, 2) | int32 |
 | analysis/variance/system3.npz | copy | (4, 256, 128, 2) | bool |
+
+
+## Draw allocation supplement
+
+See the [extension guide](extension/README.md) for condition codes, pairing and denominators.
+
+| File | Key | Shape | Type |
+| --- | --- | --- | --- |
+| extension/schedule_summary.npz | cvd | (4, 8, 96, 5, 3) | float64 |
+| extension/schedule_summary.npz | reads | (4, 8, 96, 5, 2) | int64 |
+| extension/schedule_summary.npz | signed | (4, 8, 96, 5, 128, 2) | int16 |
+| extension/schedule_summary.npz | dec | (4, 8, 96, 5, 2, 2) | int16 |
+
+## Replay coverage in 2.4.0
+
+| File | Key | Shape | Type |
+| --- | --- | --- | --- |
+| analysis/observations.npz | training | (8, 384, 3) | int32 |
+| analysis/observations.npz | evaluation | (8, 8, 64, 128, 3) | int32 |
+| extension/refits.npz | Potts | (8, 8, 5, 64, 2) | int16 |
+| extension/refits.npz | Matched | (8, 8, 5, 64, 2) | int16 |
+| extension/refits.npz | Additional | (8, 8, 5, 128, 2) | int16 |
+| extension/kernels.npz | signed | (4, 5, 128, 6, 128, 8) | int32 |
+| extension/kernels.npz | mask | (4, 5, 128, 128, 2) | bool |
+| extension/kernels.npz | reads | (4, 5, 128, 128, 2, 2) | int32 |
+| extension/kernels.npz | cost_hit | (4, 5, 128, 6, 10, 2) | int16 |
+| extension/kernels.npz | subset0 | (451,) | int64 |
+| extension/kernels.npz | perm0 | (4, 484) | int64 |
+| extension/kernels.npz | overlap0 | (4,) | int64 |
+| extension/kernels.npz | size0 | (2,) | int64 |
+| extension/kernels.npz | subset1 | (1113,) | int64 |
+| extension/kernels.npz | perm1 | (4, 678) | int64 |
+| extension/kernels.npz | overlap1 | (4,) | int64 |
+| extension/kernels.npz | size1 | (2,) | int64 |
+| extension/kernels.npz | subset2 | (400,) | int64 |
+| extension/kernels.npz | perm2 | (4, 800) | int64 |
+| extension/kernels.npz | overlap2 | (4,) | int64 |
+| extension/kernels.npz | size2 | (2,) | int64 |
+| extension/kernels.npz | subset3 | (158,) | int64 |
+| extension/kernels.npz | perm3 | (4, 416) | int64 |
+| extension/kernels.npz | overlap3 | (4,) | int64 |
+| extension/kernels.npz | size3 | (2,) | int64 |
+| extension/energy0.npz | signed | (8, 64, 4096, 2) | int16 |
+| extension/energy0.npz | distance | (8, 64, 4096) | int64 |
+| extension/energy0.npz | cost_hit | (8, 64, 3, 11, 2) | int16 |
+| extension/energy1.npz | signed | (8, 64, 512, 2) | int16 |
+| extension/energy1.npz | distance | (8, 64, 512) | int64 |
+| extension/energy1.npz | cost_hit | (8, 64, 2, 11, 2) | int16 |
+| extension/energy2.npz | signed | (8, 64, 4096, 2) | int16 |
+| extension/energy2.npz | distance | (8, 64, 4096) | int64 |
+| extension/energy2.npz | cost_hit | (8, 64, 3, 11, 2) | int16 |
+| extension/energy3.npz | signed | (8, 64, 512, 2) | int16 |
+| extension/energy3.npz | distance | (8, 64, 512) | int64 |
+| extension/energy3.npz | cost_hit | (8, 64, 2, 11, 2) | int16 |

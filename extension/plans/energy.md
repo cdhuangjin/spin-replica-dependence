@@ -1,0 +1,19 @@
+# Energy monitoring after missed seed reuse
+
+Prospective local follow-up on separate keys. The paired Metropolis study showed inflation of the variance in terminal energy despite few bond detections. This prompted the following stress test. The data are neither measured failures nor observations from equilibrium.
+
+## Target and strategy
+
+For terminal energies define dx=E(x0)-E(x1), dy=E(y0)-E(y1), C=dx dy/2 and V=(dx^2+dy^2)/4. C is antisymmetric under a swap, V and |C| are invariant. Average four capitals starting at one with rho0=.025,.05,.10,.20. At each step multiply by one plus clip(tanh(rho0 C/((1-rho0^2) v)),±.90), where v is the mean of V from strictly earlier quartets. Use zero payoff when v is unavailable or zero. A bivariate normal reference motivates this stake. Validity comes from conditional within-bank swap invariance. Stop when the average reaches 20. Do not take the earliest crossing among its components.
+
+Comparators are the existing .90 inclusive signed ranks for site and bond counts, negative absolute energy differences and C. Include one-sided online Newton fractions [0,.5] starting at zero for both energy rank scores. Include .10 sign(C) and .20 C/V with zero payoff on zero V. At each fixed horizon estimate rejection using the upper .05 one-sample t test of C (positive mean rule on constant samples, approximate) and the exact upper .05 binomial test of positive signs among nonties. These do not provide any early stopping and have the full horizon cost.
+
+## Systems, seeds and measurement
+
+Use the same released Ocean compiled classical CPU Metropolis kernel, eight-sweep scaled schedule, independent initial signs and whole paired seed interventions. Use the four earlier systems, plus unit Max-Cut annealing objectives on the ACTIVSg500, RTE1888, Berlin-Tiergarten and Winnipeg topologies reused from the Gumbel holdout. These are new objectives on known inputs. Use positive integer API seeds below 2^53, exactly representable in double precision. Earlier studies used the larger API range. Check within-stream uniqueness of raw keys and report any cross-stream collisions. Verify each native energy against a direct edge sum with absolute tolerance 1e-7. Round the edge sums to the 1e-8 grid before taking differences. Compute exact integer products before floating-point conversion. Test swap equivariance, ties and range on artificial inputs. Pilot tag 31122909 uses six quartets per system only for compatibility.
+
+Generate 64 streams per graph for independent, within .20, aligned .20 and aligned 1 conditions. Maximum horizons respectively 4096,512,4096,512. Report at 128,512,4096 where available, pairing identical input paths across all methods. Total 2048 streams and 4,718,592 quartets. Use PCG64 seed sequences [31122901,graph,condition,replicate]. Execution order randomized by 31122902. Complete all cells before inspecting outcomes. Integrity failures require a separate record and deterministic repair. No efficacy stopping or substitutions.
+
+## Decision
+
+At full assigned reuse and 512 quartets compare the energy capital mixture to bond rank and to the absolute energy-distance rank with directional Newton betting by hit probability. For each paired difference use half-width sqrt(2 log(80)/512) in a two-sided Hoeffding interval. The two intervals have at least 95% simultaneous coverage. Individual support requires a lower endpoint above .10. Report each result irrespective of the other. Screen both symmetric conditions at the longest available horizon for the three rules with a binomial(512,.05) upper tail below .05/6. Investigate any flag. Results at .20, per-system values, restricted costs, other controls and other horizons are descriptive. Successive studies have separate hypotheses and no combined simultaneous coverage.

@@ -55,6 +55,8 @@ f=np.load(o.repo/'analysis/cursors/condition_2.npz')
 both,same=f['index'].sum(1).transpose(2,0,1)
 z=f['dec'][...,1].sum(1)
 print(z.sum(0),100*same.sum(0)/both.sum(0),100*(same/both).mean(0))
-k=int(np.argmax(z.sum(0)[0]))
+# The generating program records the edge rank first, then the site rank.
+# Read the documented column directly, independently of observed alarm rates.
+k=0
 assert list(z[:,:,k].sum(0))==[700,198,61,32,30]
 save('alignment',[[names[i],j,both[i,j],same[i,j],100*same[i,j]/both[i,j],z[i,j,k]]for i in range(8)for j in range(5)],'graph setting joint same pct hits')
