@@ -1,16 +1,37 @@
 # Shared randomness in parallel spin simulations
 
-Simulation observations and analysis code for *Pair-specific dependence and energy covariance in parallel spin simulations*. Version 2.2.0.
+Simulation observations and analysis code for *Spin inversion and energy covariance in Monte Carlo replicas with shared random numbers*. Version 2.3.0.
 
 The study compares two prespecified pairings of four labelled terminal configurations. The basic sampling unit for uncertainty is a stream, with comparisons paired within stream and stratified by fixed system. The experimental sharing interventions were controlled. They do not establish how frequently unplanned seed collisions occur.
 
+## Check the main estimates
+
+Version 2.3.0 adds a short replay, plotting code and the current manuscript numbering. Retained observations, the analysis plan, reference estimates and thresholds are unchanged from v2.2.0. The earlier title was *Pair-specific dependence and energy covariance in parallel spin simulations*.
+
+From the repository root, use Python 3.12 and a new output directory.
+
+    python -m pip install -r requirements.txt
+    python -B extension/paper_checks.py --out ../paper-check
+    python -B extension/sharing_check.py
+
+The first script verifies the release manifest. It reads the four-system [paired Gibbs counts](audit/gibbs_pairs.csv) and the separate [variance estimates](audit/gibbs_precision.csv). For Figure 5 and Table S39 it starts from [retained quartet measurements](extension/fresh.npz), reconstructs all 35 intervals and checks all 3,360 single-stream deletions against the reference files. It writes checks.json and spatial.csv. It also checks the discordant counts and paired standard errors for all 15 rows of Table S36 and saves the joint rejections for total and cross-edge tests in matched_counts.csv. For independent OpenJij streams at 512 quartets both tests reject 38 of 512 streams, with 37 in common. The half_width column is for Table S39. The 96 independent streams per system are the units of inference. Each local Run minus Visit estimate pairs the streams and retains both denominators. Ocean is a separate compiled sampler. Changes to the local schedule do not isolate the cause of Ocean's measured covariance.
+
+The second script enumerates 1,024 cases per mask for the single-bond example in Section 6 and Supplementary Section S2. It also checks the designated masks in S11.3 and recomputes the two local Gibbs variance estimates from the retained energies in a separate 1,024-stream sample per rule.
+
+To plot the checked values, install the optional plotting dependency and use the output directory above.
+
+    python -m pip install matplotlib==3.10.9
+    python -B extension/plot_spatial.py ../paper-check
+
+Plots are written in PDF, SVG and PNG formats. Methods ending in 4 are the three G11 measurements beyond distance four. The difference at this distance was outside the planned family. Earlier releases refer to the same 35 estimates as Table 3. The current Table 3 has a different subject.
+
 ## Spatial tests and matched comparisons
 
-Version 2.2.0 adds three checks requiring no third-party graphs. [Exact enumeration](extension/bond_check.py) separates within-replica independence from cross-replica covariance. [Input verification](extension/check_design.py) compares all evaluation masks and base-key digests with the original design and can regenerate the 2,560 post-copy input digests. [Exact product ranks](extension/product_rank.py) checks the alarm indicators and observation costs for both product rules at every available endpoint. Commands and expected outputs appear in the [reproduction guide](extension/README.md).
+Version 2.2.0 added three checks requiring no third-party graphs. [Exact enumeration](extension/bond_check.py) separates within-replica independence from cross-replica covariance. [Input verification](extension/check_design.py) compares all evaluation masks and base-key digests with the original design and can regenerate the 2,560 post-copy input digests. [Exact product ranks](extension/product_rank.py) checks the alarm indicators and observation costs for both product rules at every available endpoint. Commands and expected outputs appear in the [reproduction guide](extension/README.md).
 
 Version 2.1.0 introduced a [paired check of the reported ratios](extension/reference/ratio_check.csv) with 200,000 resamples per system and all single-stream deletions. It also adds [paired Gibbs input reconstruction](extension/gibbs_replay.py) and [short-endpoint randomizations](extension/reference/short_fixed.csv). The original decision family and data remain unchanged.
 
-Start with the [spatial analysis guide](extension/README.md) for the new 96-stream study, the matched endpoint replay and the post hoc sensitivity checks. These scripts run separately from the earlier analyses. [Table 3 results](extension/reference/locality.csv) include the original family of 35 contrasts. Earlier data and their replay remain available in this version and at tag v1.0.0.
+Start with the [spatial analysis guide](extension/README.md) for the new 96-stream study, the matched endpoint replay and the post hoc sensitivity checks. These scripts run separately from the earlier analyses. [Figure 5 and Table S39 estimates](extension/reference/locality.csv) include the original family of 35 contrasts. Earlier data and their replay remain available in this version and at tag v1.0.0.
 
 ## Reproduce the earlier statistics
 
