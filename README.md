@@ -1,8 +1,31 @@
 # Shared randomness in parallel spin simulations
 
-Simulation observations and analysis code for *Spin inversion and energy covariance in Monte Carlo replicas with shared random numbers*. Version 2.5.0.
+Simulation observations and analysis code for *Spin inversion and energy covariance in Monte Carlo replicas with shared random numbers*. Version 2.5.1.
 
 The study compares two prespecified pairings of four labelled terminal configurations. The basic sampling unit for uncertainty is a stream, with comparisons paired within stream and stratified by fixed system. The experimental sharing interventions were controlled. They do not establish how frequently unplanned seed collisions occur.
+
+## Reproduce the energy covariance results
+
+The two-bond example shows that the allocation of shared draws can generate
+cross-bond covariance while reducing the variance of the four-replica energy
+mean. To reproduce the exact fractions and the draw-index trace:
+
+    python -B extension/two_bonds.py
+
+On the eight-system sample, the net disjoint-bond contribution is positive
+by the approximate simultaneous intervals for eight of eight compiled Ocean
+comparisons. It increases for four of eight paired comparisons when the
+local implementation uses one block per run instead of reserving a position
+per visit. To reproduce Figure 5 and Table S39 from the archived streams:
+
+    python -B extension/paper_checks.py --out ../paper-check
+
+The output includes spatial.csv and the single-stream deletion checks.
+The [spatial data card](extension/SPATIAL_DATA.md) describes the inputs,
+intervals and full replay. These experiments use finite sweeps and eight
+fixed systems at 20% sharing. Version 2.5.1 foregrounds these analyses.
+The archived simulation measurements and analysis code are the same as in
+version 2.5.0.
 
 ## Check the spatial experiment and the two-bond example
 
