@@ -1,8 +1,19 @@
 # Shared randomness in parallel spin simulations
 
-Simulation observations and analysis code for *Spin inversion and energy covariance in Monte Carlo replicas with shared random numbers*. Version 2.4.0.
+Simulation observations and analysis code for *Spin inversion and energy covariance in Monte Carlo replicas with shared random numbers*. Version 2.5.0.
 
 The study compares two prespecified pairings of four labelled terminal configurations. The basic sampling unit for uncertainty is a stream, with comparisons paired within stream and stratified by fixed system. The experimental sharing interventions were controlled. They do not establish how frequently unplanned seed collisions occur.
+
+## Check the spatial experiment and the two-bond example
+
+Version 2.5.0 includes a [data card](extension/SPATIAL_DATA.md), a stream replay check and regression tests. The archived simulation arrays, graph definitions and original analysis plan are unchanged. Run from the repository root with the dependencies in requirements.txt and Python 3.12. Use an external cache directory for Numba if working on read-only media.
+
+    python -B extension/two_bonds.py
+    python -B extension/test_replay.py
+    python -B extension/spatial_replay.py
+    python -B extension/spatial_replay.py --inputs --jobs 4
+
+The first command prints the two-replica index trace and four exact decompositions. The second checks repeatability, detection of altered inputs, block resets and agreement with the local spin-update implementation. The third checks the stored score identities and the frozen sources. The fourth reconstructs the inputs to all 768 spatial streams without graphs. Only a separate simulation run with the original graphs tests regeneration of the numerical outcomes. See the data card for the command and software versions.
 
 ## Reproduce the draw allocation comparison
 

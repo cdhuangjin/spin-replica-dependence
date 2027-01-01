@@ -98,3 +98,8 @@ The extra arrays permit replay of the alarm decisions and reproduction of the re
 - paired_local.py treats each full stream as one unit and uses equal system weights. It reads separate alarm and variance samples. These comparisons are descriptive. A zero residual in the energy contrast gives no information about equality of spin configurations.
 
 Tables S25, S27, S28 and S30 can be checked from signed contrasts and derived observations. The archived inputs are sufficient for decision replay, not a trajectory-level reconstruction of every simulation. Original third-party graphs are excluded.
+
+
+## Version 2.5.0
+
+See the [spatial data card](SPATIAL_DATA.md) for exact checks and scope. Run two_bonds.py for the worked example in Section S12.4. The two-visit block illustrates index reset only. The exact variance comparisons use a position per visit or one block over the four visits. The test_replay.py checks use synthetic two-bond data and one regenerated spatial input stream. No training, model download or third-party graph is required for those tests.
